@@ -1,0 +1,123 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main container */
+.todo-container {
+  width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.todo-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Input */
+#taskInput {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#taskInput:focus {
+  border-color: #2575fc;
+}
+
+/* Add button */
+.add-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  background: #2575fc;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #1d5ed6;
+}
+
+/* List */
+.todo-list {
+  list-style: none;
+  margin-top: 25px;
+}
+
+/* Task item */
+.todo-list li {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.todo-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Task text */
+.todo-list span {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Buttons */
+.todo-list button {
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  margin-left: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Edit button */
+.todo-list button:first-of-type {
+  background: #f39c12;
+}
+
+.todo-list button:first-of-type:hover {
+  background: #d68910;
+}
+
+/* Delete button */
+.todo-list button:last-of-type {
+  background: #e74c3c;
+}
+
+.todo-list button:last-of-type:hover {
+  background: #c0392b;
+}
